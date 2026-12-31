@@ -60,14 +60,16 @@
       {% endif %}
 
       header .image.avatar {
-        width: 100px;
-        max-width: 100%;
         display: inline-block;
+        width: 120px;
       }
       
       header .image.avatar img {
-        width: 100%;
-        height: auto;
+        width: 120px !important;
+        height: 120px !important;
+        padding: 0 !important;
+        object-fit: cover;
+        border-radius: 50%;
       }
     </style>
   </head>
