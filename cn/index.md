@@ -1,7 +1,7 @@
 ---
 layout: homepage
 title: 章明
-permalink: /cn/
+permalink: /
 ---
 ## 欢迎！
 
