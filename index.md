@@ -1,7 +1,7 @@
 ---
 layout: homepage
 title: Ming Zhang
-permalink: /
+permalink: /en/
 ---
 
 ## About Me
