@@ -37,28 +37,39 @@
     {% endif %}
   
     <style>
-    {% if page.url contains '/cn/' %}
-  
-    /* 中文页面 */
-    body, h1, h2, h3, h4, p, li {
-      font-family: "PingFang SC", "Microsoft YaHei", sans-serif;
-    }
-  
-    section {
-      font-size: 17px;
-      line-height: 1.85;
-    }
-  
-    {% else %}
-  
-    /* 英文页面，保留原有字体 */
-    section {
-      font-size: 18px;
-      line-height: 1.65;
-    }
-  
-    {% endif %}
-  </style>
+      {% if page.url == '/' %}
+    
+      /* 中文页面 */
+      body, h1, h2, h3, h4, p, li {
+        font-family: "PingFang SC", "Microsoft YaHei", sans-serif;
+      }
+    
+      section {
+        font-size: 17px;
+        line-height: 1.85;
+      }
+    
+      {% else %}
+    
+      /* 英文页面，保留原有字体 */
+      section {
+        font-size: 18px;
+        line-height: 1.65;
+      }
+    
+      {% endif %}
+
+      header .image.avatar {
+        width: 100px;
+        max-width: 100%;
+        display: inline-block;
+      }
+      
+      header .image.avatar img {
+        width: 100%;
+        height: auto;
+      }
+    </style>
   </head>
   <body>
 
